@@ -1,0 +1,106 @@
+DIGEST abb26ee683370d391873277182d3f83f
+FAlgebra.Center
+R28:32 Algebra.Group <> <> lib
+R34:41 Algebra.Subgroup <> <> lib
+def 56:61 <> center
+R68:68 Algebra.Group <> G defax
+binder 64:64 <> z:1
+R94:94 Algebra.Group <> G defax
+binder 90:90 <> a:2
+R104:106 Coq.Init.Logic <> ::type_scope:x_'='_x not
+R98:102 Algebra.Group <> :::x_'<+>'_x not
+R97:97 Algebra.Center <> z:1 var
+R103:103 Algebra.Center <> a:2 var
+R108:112 Algebra.Group <> :::x_'<+>'_x not
+R107:107 Algebra.Center <> a:2 var
+R113:113 Algebra.Center <> z:1 var
+prf 123:131 <> center_id
+R135:140 Algebra.Center <> center def
+R142:142 Algebra.Group <> e defax
+R161:166 Algebra.Center <> center def
+R189:192 Algebra.Group <> id_l thm
+R189:192 Algebra.Group <> id_l thm
+R189:192 Algebra.Group <> id_l thm
+R205:208 Algebra.Group <> id_r prfax
+R205:208 Algebra.Group <> id_r prfax
+R205:208 Algebra.Group <> id_r prfax
+prf 238:250 <> center_closed
+binder 263:263 <> x:3
+binder 265:265 <> y:4
+R276:279 Coq.Init.Logic <> ::type_scope:x_'->'_x not
+R268:273 Algebra.Center <> center def
+R275:275 Algebra.Center <> x:3 var
+R288:291 Coq.Init.Logic <> ::type_scope:x_'->'_x not
+R280:285 Algebra.Center <> center def
+R287:287 Algebra.Center <> y:4 var
+R292:297 Algebra.Center <> center def
+R301:305 Algebra.Group <> :::x_'<+>'_x not
+R300:300 Algebra.Center <> x:3 var
+R306:306 Algebra.Center <> y:4 var
+R326:331 Algebra.Center <> center def
+R358:362 Algebra.Group <> assoc prfax
+R358:362 Algebra.Group <> assoc prfax
+R358:362 Algebra.Group <> assoc prfax
+R358:362 Algebra.Group <> assoc prfax
+R396:400 Algebra.Group <> assoc prfax
+R396:400 Algebra.Group <> assoc prfax
+R396:400 Algebra.Group <> assoc prfax
+R445:449 Algebra.Group <> assoc prfax
+R445:449 Algebra.Group <> assoc prfax
+R445:449 Algebra.Group <> assoc prfax
+R445:449 Algebra.Group <> assoc prfax
+prf 479:488 <> center_inv
+binder 501:501 <> x:5
+R512:515 Coq.Init.Logic <> ::type_scope:x_'->'_x not
+R504:509 Algebra.Center <> center def
+R511:511 Algebra.Center <> x:5 var
+R516:521 Algebra.Center <> center def
+R524:524 Algebra.Group <> i defax
+R526:526 Algebra.Center <> x:5 var
+R546:551 Algebra.Center <> center def
+R573:580 Algebra.Group <> cancel_r thm
+R586:590 Algebra.Group <> :::x_'<+>'_x not
+R583:583 Algebra.Group <> i defax
+R596:600 Algebra.Group <> :::x_'<+>'_x not
+R601:601 Algebra.Group <> i defax
+R573:580 Algebra.Group <> cancel_r thm
+R586:590 Algebra.Group <> :::x_'<+>'_x not
+R583:583 Algebra.Group <> i defax
+R596:600 Algebra.Group <> :::x_'<+>'_x not
+R601:601 Algebra.Group <> i defax
+R621:625 Algebra.Group <> assoc prfax
+R630:630 Algebra.Group <> i defax
+R621:625 Algebra.Group <> assoc prfax
+R630:630 Algebra.Group <> i defax
+R621:625 Algebra.Group <> assoc prfax
+R630:630 Algebra.Group <> i defax
+R649:656 Algebra.Group <> left_inv thm
+R649:656 Algebra.Group <> left_inv thm
+R649:656 Algebra.Group <> left_inv thm
+R670:674 Algebra.Group <> assoc prfax
+R677:677 Algebra.Group <> i defax
+R670:674 Algebra.Group <> assoc prfax
+R677:677 Algebra.Group <> i defax
+R670:674 Algebra.Group <> assoc prfax
+R677:677 Algebra.Group <> i defax
+R718:722 Algebra.Group <> assoc prfax
+R725:725 Algebra.Group <> i defax
+R718:722 Algebra.Group <> assoc prfax
+R725:725 Algebra.Group <> i defax
+R718:722 Algebra.Group <> assoc prfax
+R725:725 Algebra.Group <> i defax
+R746:753 Algebra.Group <> left_inv thm
+R746:753 Algebra.Group <> left_inv thm
+R746:753 Algebra.Group <> left_inv thm
+R764:772 Algebra.Center <> center_id thm
+R764:772 Algebra.Center <> center_id thm
+prf 821:838 <> center_is_subgroup
+R842:849 Algebra.Subgroup <> subgroup def
+R851:856 Algebra.Center <> center def
+R875:882 Algebra.Subgroup <> subgroup def
+R913:921 Algebra.Center <> center_id thm
+R913:921 Algebra.Center <> center_id thm
+R967:979 Algebra.Center <> center_closed thm
+R967:979 Algebra.Center <> center_closed thm
+R1016:1025 Algebra.Center <> center_inv thm
+R1016:1025 Algebra.Center <> center_inv thm
