@@ -171,3 +171,28 @@ Proof.
   apply (inv_uniq_r e e).
   apply id_l.
 Qed.
+
+Lemma id_comm :
+  forall a : G, a <+> e = e <+> a.
+Proof.
+  intros.
+  rewrite id_r.
+  rewrite id_l.
+  reflexivity.
+Qed.
+
+Lemma comm_inv_r : 
+  forall a b,
+  a <+> b = b <+> a ->
+  a <+> i b = i b <+> a.
+Proof.
+  (* TODO *)
+Admitted.
+
+Lemma comm_inv_l : 
+  forall a b,
+  a <+> b = b <+> a ->
+  i a <+> b = b <+> i a.
+Proof.
+  (* TODO *)
+Admitted. 

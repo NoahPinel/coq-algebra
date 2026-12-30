@@ -36,3 +36,80 @@ Proof.
   exact (H1 x (i y) H2 (Hinv y H3)).
   exact Hinv.
 Qed.
+
+Definition intersection (H K : G -> Prop) : G -> Prop :=
+  fun x => H x /\ K x.
+
+(* H,K \leq G\implies H\cap K\leq G *)
+Lemma subgroup_intersection : 
+forall H K : G -> Prop,
+  subgroup H ->
+  subgroup K ->
+  subgroup (intersection H K).
+Proof.
+  intros.
+  unfold subgroup in *.
+  destruct H0 as [He [Hclosed Hinv]].
+  destruct H1 as [Ke [Kclosed Kinv]].
+  
+  unfold intersection.
+  split.
+  split.
+  exact He.
+  exact Ke.
+  
+  split.
+  intros.
+  destruct H0 as [Hx Kx].
+  destruct H1 as [Hy Ky].
+  split.
+  exact (Hclosed x y Hx Hy).
+  exact (Kclosed x y Kx Ky).
+  
+  intros.  
+  destruct H0 as [Hx Kx].
+  split.
+  exact (Hinv x Hx).
+  exact (Kinv x Kx).
+Qed.
+  
+Definition centralizer (a : G) : G -> Prop :=
+  fun x => x <+> a = a <+> x.
+
+Lemma centralizer_subgroup : forall a : G,
+  subgroup (centralizer a).
+Proof.
+  intros.
+  apply (subgroup_test (centralizer a)).
+  
+  exists e.
+  unfold centralizer.
+  rewrite id_l.
+  rewrite id_r.
+  reflexivity.
+  
+  intros.
+  unfold centralizer in *.
+  rewrite <- (assoc a x (i y)).
+  rewrite <- H.
+  
+  assert (Hy_inv : i y <+> a = a <+> i y).
+  {
+    apply (cancel_r (i y <+> a) (a <+> i y) y).
+    rewrite (assoc (i y) a y). 
+    rewrite <- H0.
+    rewrite <- assoc.
+    rewrite left_inv.
+    rewrite assoc.
+    rewrite left_inv.
+    rewrite id_comm.
+    reflexivity.
+  }
+  
+  rewrite (assoc x (i y) a).
+  rewrite Hy_inv.
+  rewrite <- assoc.
+  reflexivity.
+Qed.
+  
+  
