@@ -1,0 +1,24 @@
+# Coq compilation artifacts
+*.vo
+*.vos
+*.vok
+*.vio
+*.glob
+*.aux
+.coq-native/
+.lia.cache
+.nia.cache
+
+# Generated Makefiles
+CoqMakefile
+CoqMakefile.conf
+.CoqMakefile.d
+
+# Formatter output
+*.beautified
+
+# Editor files and backups
+*.swp
+*.swo
+*~
+\#*\#
