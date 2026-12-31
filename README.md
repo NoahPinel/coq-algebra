@@ -2,7 +2,7 @@ Formalizing some simple algebra stuff !
 
 Where it sits now:
 
-Proved up to cyc implies abelian ! But I realized if I want to formalize further I will run into some problems, for example, defining a morphism would be a pain with how I have this set up currently...
+Proved up to cyc implies abelian !
 
 However, I realized that if I want to formalize more substantial results, I'll run into some limitations with my current implementation. Defining a group homomorphism, for example, would be a pain in the ass when working with globally declared group parameters and axioms.
 
