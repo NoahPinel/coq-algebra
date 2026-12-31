@@ -186,13 +186,26 @@ Lemma comm_inv_r :
   a <+> b = b <+> a ->
   a <+> i b = i b <+> a.
 Proof.
-  (* TODO *)
-Admitted.
+  intros.
+  apply (cancel_r (a <+> i b) (i b <+> a) b).
+  rewrite assoc.
+  rewrite left_inv.
+  rewrite assoc.
+  rewrite H.
+  rewrite <- assoc.
+  rewrite left_inv.
+  rewrite id_comm.
+  reflexivity.
+Qed.
 
 Lemma comm_inv_l : 
   forall a b,
   a <+> b = b <+> a ->
   i a <+> b = b <+> i a.
 Proof.
-  (* TODO *)
-Admitted. 
+  intros.
+  symmetry.
+  apply comm_inv_r.
+  symmetry.
+  exact H.
+Qed.
