@@ -1,8 +1,9 @@
 -Q theories Algebra
 
+theories/GroupStructure.v
+theories/GroupFacts.v
 theories/Subgroup.v
 theories/Center.v
 theories/Power.v
 theories/Cyclic.v
-theories/GroupStructure.v
-theories/GroupFacts.v
+theories/TheZoo.v

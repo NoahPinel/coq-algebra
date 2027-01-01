@@ -1,4 +1,5 @@
 From Algebra Require Import GroupStructure.
+Require Import Setoid.
 
 Section GroupFacts.
 

@@ -99,7 +99,3 @@ Section CyclicGroups.
   Qed.
 
 End CyclicGroups.
-
-Check cyclic_abelian.
-Print Assumptions cyclic_abelian.
-Check (cyclic_abelian integer_group).

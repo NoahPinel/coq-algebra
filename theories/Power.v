@@ -194,11 +194,14 @@ Section Powers.
   Qed.
 End Powers.
 Check power.
+(*
 
 Compute (power integer_group 3%Z 4).
 Compute (power integer_group 5%Z 0).
 Compute (power integer_group 5%Z 3).
 Compute (power integer_group (-2)%Z 4).
 
-(* Cool now I can work with arb grps : Group ! *)
+Cool now I can work with arb grps : Group !.
 Check (power_add integer_group 3%Z 2 4).
+
+*)
