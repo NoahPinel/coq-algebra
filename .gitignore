@@ -9,6 +9,11 @@
 .lia.cache
 .nia.cache
 
+.fdb_latexmk  
+.fls
+.log
+.gz  
+
 # Generated Makefiles
 CoqMakefile
 CoqMakefile.conf
