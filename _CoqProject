@@ -1,6 +1,5 @@
 -Q theories Algebra
 
-theories/Group.v
 theories/Subgroup.v
 theories/Center.v
 theories/Power.v

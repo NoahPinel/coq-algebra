@@ -1,12 +1,23 @@
-(**
-   I found this website that contained what appears
-   to be an assignment for a past course at umass.
+(*
+  !!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!
+  !                                                           !  
+  ! Legacy implementation of elementary group theory using    !
+  ! globally declared parameters and axioms.                  !
+  !                                                           !
+  ! Superseded by a dependent record representation in        !
+  ! GroupStructure.v and parameterized proofs in GroupFacts.v.!
+  ! Retained for historical and educational purposes.         !
+  !                                                           !
+  !!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!
 
-   Provided the basic "group" laws, prove some basic
-   lemmas...
+  I found this website that contained what appears
+  to be an assignment for a past course at umass.
 
-   Link := https://people.cs.umass.edu/~arjun/courses/cs691pl-spring2014/assignments/groups.html
- **)
+  Provided the basic "group" laws, prove some basic
+  lemmas...
+
+  Link := https://people.cs.umass.edu/~arjun/courses/cs691pl-spring2014/assignments/groups.html
+*)
 Require Import Setoid.
 
 (* The set of the group. *)
