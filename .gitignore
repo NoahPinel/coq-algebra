@@ -9,10 +9,13 @@
 .lia.cache
 .nia.cache
 
-.fdb_latexmk  
-.fls
-.log
-.gz  
+# LaTeX compilation artifacts
+*.fdb_latexmk
+*.fls
+*.log
+*.synctex.gz
+*.out
+*.toc
 
 # Generated Makefiles
 CoqMakefile
