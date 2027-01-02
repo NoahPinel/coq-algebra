@@ -7,3 +7,5 @@ theories/Center.v
 theories/Power.v
 theories/Cyclic.v
 theories/TheZoo.v
+theories/Product.v
+theories/Morphisms.v
